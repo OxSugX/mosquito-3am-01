@@ -7,7 +7,7 @@ entry.txt UTF-8, 1 to 100 characters, one line.
 
 import os
 
-ENTRY = '3:07 a.m., behind the curtain rail, left ankle: table for one, and I brought my own straw.'
+ENTRY = '3:07 a.m., curtain rail, left ankle: table for one, no reservation, I brought my own straw.'
 LIMIT = 100
 
 
